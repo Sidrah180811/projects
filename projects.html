@@ -1,0 +1,122 @@
+<html>
+    <head>
+        <title>Portfolio</title>
+        <style>
+            body{
+                margin:0;
+                font-family:Arial, Helvetica, sans-serif;
+                background-color: beige;
+            }
+            .topnav {
+                overflow:hidden;
+                background-color:lightpink;
+
+            }
+            .topnav a{
+                float:left;
+                color:black;
+                text-align:center;
+                padding:14px 16px;
+                text-decoration: none;
+                font-size:17px;
+
+            }
+            .topnav a:hover{
+                background-color:lightgreen;
+                color:black;
+
+            }
+            .topnav a.active{
+                background-color:lightseagreen;
+                color:black;
+            }
+            header{
+                background:grey;
+                color:black;
+                padding:20px;
+                text-align:center;
+            }
+            projects-container {
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+
+            padding: 20px;
+
+
+            margin: auto;
+
+}
+            .project-card{
+                background:white;
+                border-radius:8px;
+                overflow:hidden;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+                text-align:center;
+                transition:transform 0.2s;
+            }
+            .project-card:hover{
+                transform: scale(1.2);
+
+            }
+            .project-card img{
+                width:150px;
+                height:100px;
+                object-fit:cover;
+            }
+            .project-card h3{
+                margin:10px;
+                font-size:1.2rem;
+            }
+            .project-card a{
+                display:inline-block;
+                margin:10px;
+                padding:8px 15px;
+                background:black;
+                color:white;
+                text-decoration:none;
+                border-radius:4px;
+
+            }
+            .project-card a:hover{
+                background:darkcyan;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a href="index.html">Home</a>
+            <a href="skills.html"> Skills</a>
+            <a href="projects.html" class="active">Projects </a>
+            <a href="gallery.html"> Gallery </a>
+            <a href="contactme.html"> Contact Me</a>
+        </div>
+
+        <header>
+            <h1>My Projects</h1>
+            <p>Cick a project to view details on live camera</p>
+        </header>
+
+        <div class="project-container">
+            <div class="project-card">
+                <img src="Pacman.PNG">
+                <h3>Pacman</h3>
+                <a href="https://scratch.mit.edu/projects/1074770052" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <img src="brick breaker.PNG">
+                <h3>Brick Breaker</h3>
+                <a href="https://scratch.mit.edu/projects/1067369829" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <img src="Area calculator.PNG">
+                <h3>Area calculator</h3>
+                <a href="https://codepen.io/Sidrah-Ejaz/pen/ByoxrpG" target="_blank">View Project</a>
+            </div>
+        </div>
+    </body>
+</html>
